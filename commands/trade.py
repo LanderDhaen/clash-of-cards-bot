@@ -12,33 +12,33 @@ class Trade(commands.GroupCog, group_name="trade", group_description="Wissel kaa
         self.bot = bot
 
     @app_commands.command(
-        name="elixir",
-        description="Wissel elixirkaarten uit voor het Clash of Cards evenement"
+        name="common",
+        description="Wissel gewone equipment uit voor het Clash of Cards evenement"
     )
-    async def trade_elixir(self, interaction: discord.Interaction):
-        await self.setup_trade(interaction, TradeType.ELIXIR)
+    async def trade_common(self, interaction: discord.Interaction):
+        await self.setup_trade(interaction, TradeType.COMMON)
 
     @app_commands.command(
-        name="dark-elixir",
-        description="Wissel duister-elixirkaarten uit voor het Clash of Cards evenement"
+        name="epic",
+        description="Wissel episch equipment uit voor het Clash of Cards evenement"
     )
-    async def trade_dark_elixir(self, interaction: discord.Interaction):
-        await self.setup_trade(interaction, TradeType.DARK_ELIXIR)
+    async def trade_epic(self, interaction: discord.Interaction):
+        await self.setup_trade(interaction, TradeType.EPIC)
 
     @app_commands.command(
-        name="builder-base",
-        description="Wissel bouwersbasiskaarten uit voor het Clash of Cards evenement"
+        name="pet",
+        description="Wissel huisdieren uit voor het Clash of Cards evenement"
     )
-    async def trade_builder_base(self, interaction: discord.Interaction):
-        await self.setup_trade(interaction, TradeType.BUILDER_BASE)
+    async def trade_pet(self, interaction: discord.Interaction):
+        await self.setup_trade(interaction, TradeType.PET)
 
 
     @app_commands.command(
-        name="super-troop",
-        description="Wissel supertroepkaarten uit voor het Clash of Cards evenement"
+        name="hero",
+        description="Wissel helden uit voor het Clash of Cards evenement"
     )
-    async def trade_super_troop(self, interaction: discord.Interaction):
-        await self.setup_trade(interaction, TradeType.SUPER_TROOP)
+    async def trade_hero(self, interaction: discord.Interaction):
+        await self.setup_trade(interaction, TradeType.HERO)
 
 
     async def setup_trade(

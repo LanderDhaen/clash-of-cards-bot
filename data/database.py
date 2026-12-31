@@ -4,7 +4,7 @@ import discord
 from peewee import *
 
 from config import IS_DEVELOPMENT
-from data.cards import BUILDER_BASE_CARDS, DARK_ELIXIR_CARDS, ELIXIR_CARDS, SUPER_TROOP_CARDS
+from data.cards import COMMON_EQUIPMENT_CARDS, EPIC_EQUIPMENT_CARDS, HERO_CARDS, PET_CARDS
 
 
 db = SqliteDatabase("db/database.db" if IS_DEVELOPMENT else "/db/database.db")
@@ -71,16 +71,16 @@ class Clan(BaseModel):
 ## Trade
 
 class TradeType(Enum):
-    ELIXIR = 0
-    DARK_ELIXIR = 1
-    BUILDER_BASE = 2
-    SUPER_TROOP = 3
+    COMMON = 0
+    EPIC = 1
+    PET = 2
+    HERO = 3
 
 TRADE_TYPES = {
-    TradeType.ELIXIR: ("Elixir", discord.Color.pink(), ELIXIR_CARDS),
-    TradeType.DARK_ELIXIR: ("Duister-elixir", discord.Color.dark_purple(), DARK_ELIXIR_CARDS),
-    TradeType.BUILDER_BASE: ("Bouwersbasis", discord.Color.blue(), BUILDER_BASE_CARDS),
-    TradeType.SUPER_TROOP: ("Supertroepen", discord.Color.orange(), SUPER_TROOP_CARDS)
+    TradeType.COMMON: ("Gewone equipment", discord.Color.blue(), COMMON_EQUIPMENT_CARDS),
+    TradeType.EPIC: ("Epische equipment", discord.Color.purple(), EPIC_EQUIPMENT_CARDS),
+    TradeType.PET: ("Huisdieren", discord.Color.green(), PET_CARDS),
+    TradeType.HERO: ("Helden", discord.Color.orange(), HERO_CARDS)
 }
 
 

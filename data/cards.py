@@ -72,7 +72,7 @@ SUPER_TROOP_CARDS = [
 
 ## Season 2
 
-COMMON_EQUIPMENT = [
+COMMON_EQUIPMENT_CARDS = [
     "Barbarian Puppet",
     "Rage Vial",
     "Earthquake Boots",
@@ -99,7 +99,7 @@ COMMON_EQUIPMENT = [
     "Electro Fangs"
 ]
 
-EPIC_EQUIPMENT = [
+EPIC_EQUIPMENT_CARDS = [
     "Giant Gauntlet",
     "Spiky Ball",
     "Snake Bracelet",
@@ -121,7 +121,7 @@ EPIC_EQUIPMENT = [
     "Revenge Deck",
 ]
 
-PETS = [
+PET_CARDS = [
     "L.A.S.S.I.",
     "Mighty Yak",
     "Electro Owl",
@@ -136,7 +136,7 @@ PETS = [
     "Greedy Raven",
 ]
 
-HEROES = [
+HERO_CARDS = [
     "Barbarian King",
     "Archer Queen",
     "Minion Prince",
