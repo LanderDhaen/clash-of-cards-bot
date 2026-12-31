@@ -69,3 +69,78 @@ SUPER_TROOP_CARDS = [
     "Ice Hound",
     "Super Bowler"
 ]
+
+## Season 2
+
+COMMON_EQUIPMENT = [
+    "Barbarian Puppet",
+    "Rage Vial",
+    "Earthquake Boots",
+    "Vampstache",
+    "Archer Puppet",
+    "Invisibility Vial",
+    "Giant Arrow",
+    "Healer Puppet",
+    "Henchmen Puppet",
+    "Dark Orb",
+    "Metal Pants",
+    "Noble Iron",
+    "Eternal Tome",
+    "Life Gem",
+    "Rage Gem",
+    "Healing Tome",
+    "Seeking Shield",
+    "Royal Gem",
+    "Hog Rider Puppet",
+    "Haste Vial",
+    "Fire Heart",
+    "Stun Blaster",
+    "Flame Blower",
+    "Electro Fangs"
+]
+
+EPIC_EQUIPMENT = [
+    "Giant Gauntlet",
+    "Spiky Ball",
+    "Snake Bracelet",
+    "Stick Horse",
+    "Frozen Arrow",
+    "Magic Mirror",
+    "Action Figure",
+    "Monolith Arrow",
+    "Dark Crown",
+    "Meteor Staff",
+    "Portal Pendant",
+    "Fireball",
+    "Lavaloon Puppet",
+    "Heroic Torch",
+    "Rocket Spear",
+    "Electro Boots",
+    "Frost Flake",
+    "Rocket Backpack",
+    "Revenge Deck",
+]
+
+PETS = [
+    "L.A.S.S.I.",
+    "Mighty Yak",
+    "Electro Owl",
+    "Unicorn",
+    "Frosty",
+    "Diggy",
+    "Poison Lizard",
+    "Phoenix",
+    "Spirit Fox",
+    "Angry Jelly",
+    "Sneezy",
+    "Greedy Raven",
+]
+
+HEROES = [
+    "Barbarian King",
+    "Archer Queen",
+    "Minion Prince",
+    "Grand Warden",
+    "Royal Champion",
+    "Dragon Duke",
+]
